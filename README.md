@@ -42,7 +42,7 @@ Conseguir minha **primeira oportunidade como estagiário de Front-end**, aprende
 
 - 💼 LinkedIn: (https://www.linkedin.com/in/joaovictoralmeidaoficial)
 - 📧 E-mail: joaovictoralmeida.dev@gmail.com
-- 🥅 X: https://x.com/DevByJoao
+- 🐦 X: https://x.com/DevByJoao
 
 ---
 
